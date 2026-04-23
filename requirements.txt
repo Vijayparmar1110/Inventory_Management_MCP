@@ -16,6 +16,8 @@ idna==3.11
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 mcp==1.27.0
+psycopg==3.3.3
+psycopg2-binary==2.9.11
 pycparser==3.0
 pydantic==2.13.1
 pydantic-settings==2.13.1
@@ -30,4 +32,5 @@ sse-starlette==3.3.4
 starlette==1.0.0
 typing-inspection==0.4.2
 typing_extensions==4.15.0
+tzdata==2026.1
 uvicorn==0.44.0
