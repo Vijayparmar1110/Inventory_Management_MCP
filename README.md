@@ -1,6 +1,6 @@
 # Inventory Management MCP (Model Context Protocol)
 
-This project is an Inventory Management system built as a Model Context Protocol (MCP) application, featuring a modular, service-oriented architecture. It is designed to manage inventory data, provide database services, and offer tools for inventory operations. The project is organized for maintainability, scalability, and interoperability with MCP-based systems.
+An Inventory Management system built with Model Context Protocol (MCP), offering modular services for managing inventory data, database operations, and tools. Designed for scalability, maintainability, and MCP interoperability.
 
 
 ## What is MCP?
